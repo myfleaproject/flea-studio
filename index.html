@@ -81,8 +81,8 @@ a:focus-visible,summary:focus-visible{outline:3px solid var(--red);outline-offse
 .s-yellow{left:3%;top:4%;width:20%;aspect-ratio:1;background:var(--yellow);border-radius:50%}
 .s-green{right:2%;bottom:-2%;width:34%;aspect-ratio:1.7;background:var(--green);border-radius:50% 50% 34% 34%/78% 78% 22% 22%}
 .s-orange{left:22%;top:-2%;width:12%;aspect-ratio:1;background:var(--orange);border-radius:50%}
-.shot{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;aspect-ratio:16/9;max-width:100%;padding:16px;text-align:center;background:var(--paper);border:2px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink)}
-.shot::before{content:"";width:0;height:0;border-style:solid;border-width:14px 0 14px 24px;border-color:transparent transparent transparent var(--red)}
+.shot{position:relative;z-index:1;aspect-ratio:16/9;max-width:100%;overflow:hidden;background:var(--paper);border:2px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink)}
+.shot iframe{display:block;width:100%;height:100%;border:0}
 
 /* situations */
 .cases{margin-top:36px;display:grid;gap:14px}
@@ -214,7 +214,7 @@ footer{padding-block:32px;border-top:1.5px solid var(--line);color:var(--muted);
         <span class="shape s-yellow"></span>
         <span class="shape s-orange"></span>
         <span class="shape s-green"></span>
-        <div class="shot"><span class="todo">[운동회 샘플 영상 삽입]</span></div>
+        <div class="shot"><iframe src="https://www.youtube-nocookie.com/embed/RAEM59qUNrw" title="PLEE STUDIO 운동회 샘플 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
       </div>
     </div>
   </section>
