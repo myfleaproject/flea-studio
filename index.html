@@ -121,6 +121,33 @@
     .hero-story{z-index:5}.story-panel.story-one,.story-panel.story-two{pointer-events:none}
     @media(max-width:900px){.hero.sports-hero{height:560svh;min-height:560svh}.sports-hero .hero-scene{top:64px;height:calc(100svh - 64px);background:#eee7dc}.sports-hero .hero-scene:before,.sports-hero .hero-scene:after{content:none}.sports-hero .hero-in{padding:clamp(24px,6vw,44px);grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-content:center;justify-items:center;gap:clamp(12px,2vh,20px)}.sports-hero .hero-copy{width:min(100%,680px);text-align:center;align-self:end}.sports-hero h1{font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.08}.sports-hero .hero-lead{margin:14px auto 0;color:#5c514a;font-size:clamp(1.05rem,2.8vw,1.25rem);line-height:1.5}.hero-camera-wrap{align-self:start;gap:10px}.camera-phone{width:min(88vw,680px);height:auto;padding:7px;border-radius:29px;transform:none}.camera-island{width:52px;height:12px;top:4px}.camera-screen{border-radius:20px}.camera-live-window{inset:0}.camera-controls{height:auto}.camera-shutter{width:40px;height:40px;right:12px}.camera-switch{right:17px}.camera-record-meta{font-size:8px;left:10px;top:9px}.camera-settings{left:10px;top:34px;font-size:8px;gap:7px}.camera-scene-dots{gap:8px}.story-stage-bg{background:linear-gradient(145deg,#e96732,#df5428)}}
     @media(max-width:620px){.sports-hero .hero-in{padding:24px 18px}.sports-hero h1{font-size:clamp(2rem,8.5vw,3.1rem)}.camera-phone{width:min(90vw,620px)} }
+
+    /* ===== hero v3: 큰 폰 + 잘리는 짐벌, 세로 스크롤 표시, 창 크기에 비례하는 카피 ===== */
+    .sports-hero .hero-in{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);padding:clamp(24px,4vw,64px) clamp(60px,7.5vw,130px) clamp(24px,4vw,64px) clamp(28px,5vw,80px);gap:clamp(20px,3vw,48px)}
+    .sports-hero .hero-copy{max-width:none}
+    .sports-hero h1{font-size:clamp(2.4rem,4vw,4.8rem);line-height:1.08}
+    .sports-hero .hero-lead{max-width:none;margin-top:.9em;font-size:clamp(1rem,1.5vw,1.8rem);line-height:1.5;white-space:nowrap}
+    .sports-hero .hero-lead span{display:block}.sports-hero .hero-lead .accent{color:#e85b2a;font-weight:800}
+    .hero-camera-wrap{position:static;width:100%}
+    .gimbal-rig{position:relative;width:min(80%,820px);translate:-8% 0;margin-bottom:0}
+    .gimbal-rig .camera-phone{width:100%;aspect-ratio:320/165}
+    .gimbal-art{position:absolute;width:187.5%;max-width:none;height:auto;left:-36.875%;top:-59.4%;pointer-events:none}
+    .gimbal-back{z-index:1}
+    .gimbal-front{z-index:3;clip-path:polygon(37% 11%,57% 11%,57% 16.4%,37% 16.4%,37% 11%,37% 43.4%,37% 48.5%,57% 48.5%,57% 43.4%,37% 43.4%)}
+    .camera-scene-dots{position:absolute;z-index:6;right:clamp(10px,1.6vw,28px);top:50%;transform:translateY(-50%);flex-direction:column;align-items:center;gap:12px;height:auto}
+    .camera-scene-dots:after{content:"↓";margin-top:2px;color:#e85b2a;font:700 15px/1 sans-serif;animation:dots-nudge 1.4s ease-in-out infinite}
+    @keyframes dots-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
+    @media(prefers-reduced-motion:reduce){.camera-scene-dots:after{animation:none}}
+    @media(max-width:900px){
+      .sports-hero .hero-in{grid-template-columns:minmax(0,1fr);padding:clamp(18px,4vw,36px) 18px 0;align-content:start;grid-template-rows:auto auto;gap:clamp(16px,3vh,28px)}
+      .sports-hero .hero-copy{align-self:start}
+      .sports-hero h1{font-size:clamp(2rem,8.4vw,4.2rem)}
+      .sports-hero .hero-lead{margin:.7em auto 0;font-size:clamp(.82rem,3.9vw,1.6rem)}
+      .hero-camera-wrap{align-self:start;width:100%;display:flex;justify-content:center}
+      .gimbal-rig{width:min(70vw,600px);translate:-6% 0;margin-top:clamp(20px,4vh,40px)}
+      .gimbal-rig .camera-phone{width:100%;padding:6px;border-radius:26px}
+      .camera-scene-dots{right:7px;gap:10px}
+    }
     @media(prefers-reduced-motion:reduce){.hero.sports-hero{height:auto;min-height:100svh}.sports-hero .hero-scene{position:relative;top:auto;height:auto;min-height:100svh}.story-panel.story-one,.story-panel.story-two{position:relative;inset:auto;opacity:1;transform:none}.story-panel.story-two{margin-top:40px}.sports-hero .hero-in{min-height:100svh}}
   </style>
 </head>
@@ -140,9 +167,11 @@
         <div class="wrap hero-in">
           <div class="hero-copy">
             <h1 id="hero-title">운동회 촬영·편집?<br><span>맡기세요!</span></h1>
-            <p class="hero-lead">유아체육 행사 촬영부터 하이라이트 편집까지, 원스톱 외주</p>
+            <p class="hero-lead"><span>유아체육 행사 촬영부터, 하이라이트 편집까지</span><span class="accent">원스톱 외주</span></p>
           </div>
           <div class="hero-camera-wrap">
+            <div class="gimbal-rig">
+            <img class="gimbal-art gimbal-back" src="assets/pictogram-gimbal-phone.png" alt="" aria-hidden="true">
             <div class="camera-phone" aria-label="아이폰 카메라 프레임 안에 담긴 유아체육 행사">
               <div class="camera-screen">
                 <span class="camera-island" aria-hidden="true"></span>
@@ -155,6 +184,8 @@
                 </div>
                 <div class="camera-controls" aria-hidden="true"><span class="camera-shutter"></span><span class="camera-switch"><i></i></span></div>
               </div>
+            </div>
+            <img class="gimbal-art gimbal-front" src="assets/pictogram-gimbal-phone.png" alt="" aria-hidden="true">
             </div>
             <div class="camera-scene-dots" aria-hidden="true"><i class="is-active"></i><i></i><i></i><i></i></div>
           </div>
