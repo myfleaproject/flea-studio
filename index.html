@@ -110,39 +110,42 @@
     .camera-phone:before,.camera-phone:after{content:"";position:absolute;z-index:4;width:4px;border-radius:4px;background:linear-gradient(90deg,#25262a,#8a8b8e,#303135)}.camera-phone:before{left:-4px;top:25%;height:23px;box-shadow:0 31px 0 #55565a,0 61px 0 #55565a}.camera-phone:after{right:-4px;top:30%;height:42px}
     .camera-screen{position:relative;display:block;width:100%;height:100%;overflow:hidden;border-radius:27px;background:#111318;box-shadow:inset 0 0 0 1px #000}
     .camera-live-window{position:absolute;inset:0;border-radius:inherit;overflow:hidden;background:#c98250}
-    .camera-island{position:absolute;z-index:5;top:6px;left:50%;width:66px;height:16px;border:1px solid #26272a;border-radius:999px;background:#050607;transform:translateX(-50%);box-shadow:inset 0 1px 2px #000}.camera-island:after{content:"";position:absolute;right:8px;top:4px;width:7px;height:7px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#4e5560 0 18%,#111318 58%);box-shadow:0 0 0 1px #30343a}
-    .sport-shot{position:absolute;inset:0;opacity:0;overflow:hidden;transition:opacity .14s linear}.sport-shot.is-active{opacity:1}
+    .camera-island{position:absolute;z-index:5;left:7px;top:50%;width:13px;height:34px;border:1px solid #26272a;border-radius:999px;background:#050607;transform:translateY(-50%);box-shadow:inset 0 1px 2px #000}
+    .camera-screen:before{content:"";position:absolute;z-index:7;top:50%;left:1px;width:3px;height:3px;border-radius:50%;background:#30d158;box-shadow:0 0 5px #30d158;transform:translateY(-50%)}    .sport-shot{position:absolute;inset:0;opacity:0;overflow:hidden;transition:opacity .14s linear}.sport-shot.is-active{opacity:1}
     .sport-shot img{display:block;width:100%;height:100%;max-width:none;object-fit:cover;transform:scale(1.06);transition:transform .15s linear;will-change:transform}
-    .camera-grid{position:absolute;z-index:2;inset:0;opacity:.24;background:linear-gradient(90deg,transparent 33.15%,#fff9 33.3%,transparent 33.45%,transparent 66.5%,#fff9 66.65%,transparent 66.8%),linear-gradient(0deg,transparent 33.15%,#fff9 33.3%,transparent 33.45%,transparent 66.5%,#fff9 66.65%,transparent 66.8%)}.focus-frame{position:absolute;z-index:3;left:50%;top:50%;width:74px;height:74px;border:1px solid #f6d84a;transform:translate(-50%,-50%)}.focus-dot{position:absolute;z-index:3;left:50%;top:50%;width:5px;height:5px;border-radius:50%;transform:translate(-50%,-50%)}.camera-record-meta{position:absolute;z-index:3;left:14px;top:13px;display:flex;align-items:center;gap:7px;color:#fff;font:700 10px/1 Arial,sans-serif;text-shadow:0 1px 3px #0008}.camera-record-meta:before{content:"";width:6px;height:6px;border-radius:50%;background:#ff5a4f;box-shadow:0 0 8px #ff5a4f}.camera-settings{position:absolute;z-index:3;left:14px;top:42px;display:grid;justify-items:center;gap:9px;color:#fff;font:700 9px/1 Arial,sans-serif;text-shadow:0 1px 3px #0009}.camera-settings i{width:12px;height:12px;border:1px solid #fff;border-radius:50%;position:relative}.camera-settings i:after{content:"";position:absolute;left:5px;top:1px;width:1px;height:9px;background:#fff;transform:rotate(35deg)}.camera-settings b{font-weight:700}.camera-settings .camera-status{width:4px;height:4px;border-radius:50%;background:#57d782;box-shadow:0 0 5px #57d782}.focus-frame{border-color:#f6d84a}.focus-dot{background:#f6d84a}
+    .camera-grid{position:absolute;z-index:2;inset:0;opacity:.24;background:linear-gradient(90deg,transparent 33.15%,#fff9 33.3%,transparent 33.45%,transparent 66.5%,#fff9 66.65%,transparent 66.8%),linear-gradient(0deg,transparent 33.15%,#fff9 33.3%,transparent 33.45%,transparent 66.5%,#fff9 66.65%,transparent 66.8%)}.camera-zoom{position:absolute;z-index:4;right:calc(18px + 12px);top:calc(50% - 32px);width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:#191919b8;color:#f5d84a;font:700 8px/1 Arial,sans-serif}.camera-zoom:after{content:"⌄";position:absolute;top:22px;color:#fff;font-size:8px}.camera-quality{position:absolute;z-index:4;left:14px;top:12px;color:#fff;font:700 8px/1 Arial,sans-serif;text-shadow:0 1px 3px #0009}.camera-record-meta{position:absolute;z-index:4;left:50%;top:9px;transform:translateX(-50%);padding:3px 5px;border-radius:3px;background:#ff453a;color:#fff;font:700 8px/1 Arial,sans-serif;letter-spacing:.02em}.camera-settings{position:absolute;z-index:3;left:14px;top:42px;display:grid;justify-items:center;gap:9px;color:#fff;font:700 9px/1 Arial,sans-serif;text-shadow:0 1px 3px #0009}.camera-settings i{width:12px;height:12px;border:1px solid #fff;border-radius:50%;position:relative}.camera-settings i:after{content:"";position:absolute;left:5px;top:1px;width:1px;height:9px;background:#fff;transform:rotate(35deg)}.camera-settings b{font-weight:700}.camera-settings .camera-status{width:4px;height:4px;border-radius:50%;background:#57d782;box-shadow:0 0 5px #57d782}.focus-frame{border-color:#f6d84a}.focus-dot{background:#f6d84a}
     .camera-controls{position:absolute;z-index:4;inset:0;display:block;background:none;pointer-events:none}
-    .camera-shutter{position:absolute;right:18px;top:50%;width:48px;height:48px;transform:translateY(-50%);border:3px solid #fff;border-radius:50%;box-shadow:inset 0 0 0 3px #dc4d43;background:#ed594f}
-    .camera-switch{position:absolute;right:27px;top:calc(50% - 58px);width:30px;height:30px;border:1px solid #ffffffa8;border-radius:50%;display:grid;place-items:center}.camera-switch i{width:12px;height:12px;border:1px solid #fff;border-radius:3px}
+    .camera-shutter{position:absolute;right:18px;top:50%;width:48px;height:48px;transform:translateY(-50%);border:2px solid #ffffffc9;border-radius:50%;box-shadow:0 1px 5px #0006;background:#14141455;display:grid;place-items:center}.camera-shutter:after{content:"";width:19px;height:19px;border-radius:5px;background:#ff3b30;box-shadow:0 0 0 1px #fff5}
+    .camera-switch{position:absolute;right:14px;top:12px;width:24px;height:24px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;background:#ffffffeb}.camera-switch i{width:11px;height:11px;border:1px solid #666;border-radius:50%}.camera-pause{position:absolute;right:14px;bottom:12px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#191919a8}.camera-pause i{width:7px;height:8px;border-left:2px solid #fff;border-right:2px solid #fff}
     .camera-scene-dots{display:flex;justify-content:center;gap:10px;height:8px}.camera-scene-dots i{width:6px;height:6px;border-radius:50%;background:#7e736b55;transition:transform .2s,background .2s}.camera-scene-dots i.is-active{background:#e85b2a;transform:scale(1.35)}
     .hero-story{z-index:5}.story-panel.story-one,.story-panel.story-two{pointer-events:none}
-    @media(max-width:900px){.hero.sports-hero{height:560svh;min-height:560svh}.sports-hero .hero-scene{top:64px;height:calc(100svh - 64px);background:#eee7dc}.sports-hero .hero-scene:before,.sports-hero .hero-scene:after{content:none}.sports-hero .hero-in{padding:clamp(24px,6vw,44px);grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-content:center;justify-items:center;gap:clamp(12px,2vh,20px)}.sports-hero .hero-copy{width:min(100%,680px);text-align:center;align-self:end}.sports-hero h1{font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.08}.sports-hero .hero-lead{margin:14px auto 0;color:#5c514a;font-size:clamp(1.05rem,2.8vw,1.25rem);line-height:1.5}.hero-camera-wrap{align-self:start;gap:10px}.camera-phone{width:min(88vw,680px);height:auto;padding:7px;border-radius:29px;transform:none}.camera-island{width:52px;height:12px;top:4px}.camera-screen{border-radius:20px}.camera-live-window{inset:0}.camera-controls{height:auto}.camera-shutter{width:40px;height:40px;right:12px}.camera-switch{right:17px}.camera-record-meta{font-size:8px;left:10px;top:9px}.camera-settings{left:10px;top:34px;font-size:8px;gap:7px}.camera-scene-dots{gap:8px}.story-stage-bg{background:linear-gradient(145deg,#e96732,#df5428)}}
+    @media(max-width:900px){.hero.sports-hero{height:560svh;min-height:560svh}.sports-hero .hero-scene{top:64px;height:calc(100svh - 64px);background:#eee7dc}.sports-hero .hero-scene:before,.sports-hero .hero-scene:after{content:none}.sports-hero .hero-in{padding:clamp(24px,6vw,44px);grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-content:center;justify-items:center;gap:clamp(12px,2vh,20px)}.sports-hero .hero-copy{width:min(100%,680px);text-align:center;align-self:end}.sports-hero h1{font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.08}.sports-hero .hero-lead{margin:14px auto 0;color:#5c514a;font-size:clamp(1.05rem,2.8vw,1.25rem);line-height:1.5}.hero-camera-wrap{align-self:start;gap:10px}.camera-phone{width:min(88vw,680px);height:auto;padding:7px;border-radius:29px;transform:none}.camera-island{left:6px;top:50%;width:11px;height:28px;transform:translateY(-50%)}.camera-screen{border-radius:20px}.camera-live-window{inset:0}.camera-controls{height:auto}.camera-shutter{width:40px;height:40px;right:12px}.camera-switch{right:17px}.camera-record-meta{font-size:8px;left:50%;right:auto;top:7px;transform:translateX(-50%)}.camera-quality{left:10px;top:10px}.camera-switch{right:10px;top:10px}.camera-pause{right:10px;bottom:10px}.camera-zoom{right:calc(12px + 10px)}.camera-settings{left:10px;top:34px;font-size:8px;gap:7px}.camera-scene-dots{gap:8px}.story-stage-bg{background:linear-gradient(145deg,#e96732,#df5428)}}
     @media(max-width:620px){.sports-hero .hero-in{padding:24px 18px}.sports-hero h1{font-size:clamp(2rem,8.5vw,3.1rem)}.camera-phone{width:min(90vw,620px)} }
 
     /* ===== hero v3: 큰 폰 + 잘리는 짐벌, 세로 스크롤 표시, 창 크기에 비례하는 카피 ===== */
     .sports-hero .hero-in{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);padding:clamp(24px,4vw,64px) clamp(60px,7.5vw,130px) clamp(24px,4vw,64px) clamp(28px,5vw,80px);gap:clamp(20px,3vw,48px)}
-    .sports-hero .hero-copy{max-width:none}
-    .sports-hero h1{font-size:clamp(2.4rem,4vw,4.8rem);line-height:1.08}
-    .sports-hero .hero-lead{max-width:none;margin-top:.9em;font-size:clamp(1rem,1.5vw,1.8rem);line-height:1.5;white-space:nowrap}
+    .sports-hero .hero-copy{max-width:none;transform:translateY(clamp(72px,18vh,160px))}
+    .sports-hero h1{font-size:clamp(2.4rem,4.5vw,5rem);line-height:1.08;white-space:nowrap}
+    .sports-hero .hero-lead{max-width:none;margin-top:.9em;font-size:clamp(1rem,1.5vw,1.8rem);line-height:1.5;white-space:normal}
     .sports-hero .hero-lead span{display:block}.sports-hero .hero-lead .accent{color:#e85b2a;font-weight:800}
     .hero-camera-wrap{position:static;width:100%}
     .gimbal-rig{position:relative;width:min(80%,820px);translate:-8% 0;margin-bottom:0}
     .gimbal-rig .camera-phone{width:100%;aspect-ratio:320/165}
     .gimbal-art{position:absolute;width:187.5%;max-width:none;height:auto;left:-36.875%;top:-59.4%;pointer-events:none}
     .gimbal-back{z-index:1}
+    @media(min-width:901px){.gimbal-rig{translate:0 14vh;transform:scale(.95);transform-origin:center center}.gimbal-back{clip-path:none}}
     .gimbal-front{z-index:3;clip-path:polygon(37% 11%,57% 11%,57% 16.4%,37% 16.4%,37% 11%,37% 43.4%,37% 48.5%,57% 48.5%,57% 43.4%,37% 43.4%)}
     .camera-scene-dots{position:absolute;z-index:6;right:clamp(10px,1.6vw,28px);top:50%;transform:translateY(-50%);flex-direction:column;align-items:center;gap:12px;height:auto}
     .camera-scene-dots:after{content:"↓";margin-top:2px;color:#e85b2a;font:700 15px/1 sans-serif;animation:dots-nudge 1.4s ease-in-out infinite}
     @keyframes dots-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}
     @media(prefers-reduced-motion:reduce){.camera-scene-dots:after{animation:none}}
+    @media(min-width:901px) and (max-width:1100px){.sports-hero .hero-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);padding-inline:3vw;gap:20px}.sports-hero h1{font-size:clamp(1.8rem,3.8vw,2.6rem)}}
     @media(max-width:900px){
       .sports-hero .hero-in{grid-template-columns:minmax(0,1fr);padding:clamp(18px,4vw,36px) 18px 0;align-content:start;grid-template-rows:auto auto;gap:clamp(16px,3vh,28px)}
-      .sports-hero .hero-copy{align-self:start}
-      .sports-hero h1{font-size:clamp(2rem,8.4vw,4.2rem)}
+      .sports-hero .hero-copy{align-self:start;transform:none}
+      .sports-hero h1{font-size:clamp(1.7rem,8.4vw,4.2rem)}
       .sports-hero .hero-lead{margin:.7em auto 0;font-size:clamp(.82rem,3.9vw,1.6rem)}
+      .sports-hero .hero-lead span{white-space:nowrap}
       .hero-camera-wrap{align-self:start;width:100%;display:flex;justify-content:center}
       .gimbal-rig{width:min(70vw,600px);translate:-6% 0;margin-top:clamp(20px,4vh,40px)}
       .gimbal-rig .camera-phone{width:100%;padding:6px;border-radius:26px}
@@ -167,7 +170,7 @@
         <div class="wrap hero-in">
           <div class="hero-copy">
             <h1 id="hero-title">운동회 촬영·편집?<br><span>맡기세요!</span></h1>
-            <p class="hero-lead"><span>유아체육 행사 촬영부터, 하이라이트 편집까지</span><span class="accent">원스톱 외주</span></p>
+            <p class="hero-lead"><span>유아체육 행사 촬영부터</span><span>하이라이트 편집까지</span><span class="accent">원스톱 외주</span></p>
           </div>
           <div class="hero-camera-wrap">
             <div class="gimbal-rig">
@@ -180,9 +183,9 @@
                   <div class="sport-shot"><img src="assets/hero-sport-ball.png" alt="큰 공을 굴리는 유아체육 행사 장면"></div>
                   <div class="sport-shot"><img src="assets/hero-sport-relay.png" alt="바통을 들고 달리는 계주 장면"></div>
                   <div class="sport-shot"><img src="assets/hero-sport-train.png" alt="아이들이 줄지어 달리는 특급열차 놀이 장면"></div>
-                  <span class="camera-record-meta" aria-hidden="true">4K · 30</span><span class="camera-settings" aria-hidden="true"><b>30</b><b>HD</b><i></i><span class="camera-status"></span></span><span class="focus-frame" aria-hidden="true"></span><span class="focus-dot" aria-hidden="true"></span><span class="camera-grid" aria-hidden="true"></span>
+                  <span class="camera-record-meta" aria-hidden="true">00:00:02</span><span class="camera-quality" aria-hidden="true">4K · 60</span><span class="camera-zoom" aria-hidden="true">2×</span><span class="camera-grid" aria-hidden="true"></span>
                 </div>
-                <div class="camera-controls" aria-hidden="true"><span class="camera-shutter"></span><span class="camera-switch"><i></i></span></div>
+                <div class="camera-controls" aria-hidden="true"><span class="camera-shutter"></span><span class="camera-switch"><i></i></span><span class="camera-pause"><i></i></span></div>
               </div>
             </div>
             <img class="gimbal-art gimbal-front" src="assets/pictogram-gimbal-phone.png" alt="" aria-hidden="true">
