@@ -95,7 +95,7 @@
     @media(prefers-reduced-motion:reduce){.hero{height:100svh;min-height:100svh}.hero-scene{position:relative;top:auto;height:100svh}.mascot{transform:none!important;translate:-50% -50%!important}}
 
     /* Sports camera opening, followed by the original interactive second and third screens */
-    .hero.sports-hero{display:block;height:560svh;min-height:560svh;padding:0;overflow:visible;background:none}
+    .hero.sports-hero{display:block;height:500svh;min-height:500svh;padding:0;overflow:visible;background:none}
     .sports-hero .hero-scene{position:sticky;top:74px;height:calc(100svh - 74px);overflow:hidden;background:#FFF5E0}
     .sports-hero .hero-scene:before{content:none}
     .sports-hero .hero-scene:after{content:none}
@@ -119,7 +119,7 @@
     .camera-switch{position:absolute;right:14px;top:12px;width:24px;height:24px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;background:#ffffffeb}.camera-switch i{width:11px;height:11px;border:1px solid #666;border-radius:50%}.camera-pause{position:absolute;right:14px;bottom:12px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#191919a8}.camera-pause i{width:7px;height:8px;border-left:2px solid #fff;border-right:2px solid #fff}
     .camera-scene-dots{display:flex;justify-content:center;gap:10px;height:8px}.camera-scene-dots i{width:6px;height:6px;border-radius:50%;background:#7e736b55;transition:transform .2s,background .2s}.camera-scene-dots i.is-active{background:#EA5E3D;transform:scale(1.35)}
     .hero-story{z-index:5}.story-panel.story-one,.story-panel.story-two{pointer-events:none}
-    @media(max-width:900px){.hero.sports-hero{height:560svh;min-height:560svh}.sports-hero .hero-scene{top:64px;height:calc(100svh - 64px);background:#FFF5E0}.sports-hero .hero-scene:before,.sports-hero .hero-scene:after{content:none}.sports-hero .hero-in{padding:clamp(24px,6vw,44px);grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-content:center;justify-items:center;gap:clamp(12px,2vh,20px)}.sports-hero .hero-copy{width:min(100%,680px);text-align:center;align-self:end}.sports-hero h1{font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.08}.sports-hero .hero-lead{margin:14px auto 0;color:#5c514a;font-size:clamp(1.05rem,2.8vw,1.25rem);line-height:1.5}.hero-camera-wrap{align-self:start;gap:10px}.camera-phone{width:min(88vw,680px);height:auto;padding:7px;border-radius:29px;transform:none}.camera-island{left:6px;top:50%;width:11px;height:28px;transform:translateY(-50%)}.camera-screen{border-radius:20px}.camera-live-window{inset:0}.camera-controls{height:auto}.camera-shutter{width:40px;height:40px;right:12px}.camera-switch{right:17px}.camera-record-meta{font-size:8px;left:50%;right:auto;top:7px;transform:translateX(-50%)}.camera-quality{left:10px;top:10px}.camera-switch{right:10px;top:10px}.camera-pause{right:10px;bottom:10px}.camera-zoom{right:calc(12px + 10px)}.camera-settings{left:10px;top:34px;font-size:8px;gap:7px}.camera-scene-dots{gap:8px}.story-stage-bg{background:linear-gradient(145deg,#EA5E3D,#EA5E3D)}}
+    @media(max-width:900px){.hero.sports-hero{height:500svh;min-height:500svh}.sports-hero .hero-scene{top:64px;height:calc(100svh - 64px);background:#FFF5E0}.sports-hero .hero-scene:before,.sports-hero .hero-scene:after{content:none}.sports-hero .hero-in{padding:clamp(24px,6vw,44px);grid-template-columns:1fr;grid-template-rows:auto minmax(0,1fr);align-content:center;justify-items:center;gap:clamp(12px,2vh,20px)}.sports-hero .hero-copy{width:min(100%,680px);text-align:center;align-self:end}.sports-hero h1{font-size:clamp(2.2rem,7vw,3.2rem);line-height:1.08}.sports-hero .hero-lead{margin:14px auto 0;color:#5c514a;font-size:clamp(1.05rem,2.8vw,1.25rem);line-height:1.5}.hero-camera-wrap{align-self:start;gap:10px}.camera-phone{width:min(88vw,680px);height:auto;padding:7px;border-radius:29px;transform:none}.camera-island{left:6px;top:50%;width:11px;height:28px;transform:translateY(-50%)}.camera-screen{border-radius:20px}.camera-live-window{inset:0}.camera-controls{height:auto}.camera-shutter{width:40px;height:40px;right:12px}.camera-switch{right:17px}.camera-record-meta{font-size:8px;left:50%;right:auto;top:7px;transform:translateX(-50%)}.camera-quality{left:10px;top:10px}.camera-switch{right:10px;top:10px}.camera-pause{right:10px;bottom:10px}.camera-zoom{right:calc(12px + 10px)}.camera-settings{left:10px;top:34px;font-size:8px;gap:7px}.camera-scene-dots{gap:8px}.story-stage-bg{background:linear-gradient(145deg,#EA5E3D,#EA5E3D)}}
     @media(max-width:620px){.sports-hero .hero-in{padding:24px 18px}.sports-hero h1{font-size:clamp(2rem,8.5vw,3.1rem)}.camera-phone{width:min(90vw,620px)} }
 
     /* ===== hero v3: 큰 폰 + 잘리는 짐벌, 세로 스크롤 표시, 창 크기에 비례하는 카피 ===== */
@@ -176,7 +176,7 @@
     /* use-cards: 영상 하나, 세 곳에서 */
     .story-panel.story-second{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;justify-items:center;gap:clamp(18px,3.4vh,40px);text-align:center}
     .story-panel.story-second .story-copy{max-width:1100px}
-    .story-panel.story-second .use-eyebrow{margin-bottom:clamp(8px,1.4vh,14px);font-size:clamp(.78rem,.95vw,.95rem);font-weight:800;letter-spacing:.14em;color:#fff;opacity:.85}
+    .story-panel.story-second .use-eyebrow{margin-bottom:clamp(8px,1.4vh,14px);font-size:clamp(1rem,1.5vw,1.5rem);font-weight:800;letter-spacing:-.02em;color:#fff;opacity:.92}
     .story-panel.story-second h2{font-size:clamp(2rem,3.9vw,4.4rem);line-height:1.12;letter-spacing:-.05em;color:#fff}
     .story-panel.story-second .use-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,28px);width:min(100%,1320px);list-style:none;margin:0;padding:0;text-align:left}
     .story-panel.story-second .use-card{display:flex;flex-direction:column;overflow:hidden;border-radius:clamp(18px,1.8vw,28px);background:#fff5e0;color:#3a312b;box-shadow:0 18px 40px #7c2c1230;transform:translateY(calc((1 - var(--story-two,0))*(1rem + var(--i,0)*1.2rem)))}
@@ -190,7 +190,7 @@
     .story-panel.story-second .use-desc{font-size:clamp(.88rem,1.05vw,1.08rem);line-height:1.55;font-weight:600;color:#4d423a;word-break:keep-all}
     .story-panel.story-second .use-tags{margin-top:clamp(8px,1.3vh,14px);font-size:clamp(.72rem,.82vw,.84rem);font-weight:600;color:#a39a8f}
     @media(max-width:900px){.story-panel.story-second{inset:6% 5%}.story-panel.story-second .use-art{height:clamp(110px,18vh,190px)}.story-panel.story-second .use-body{padding-inline:14px}.story-panel.story-second .use-desc{line-height:1.45}}
-    @media(max-width:620px){.story-panel.story-second{inset:4% 5%;gap:12px}.story-panel.story-second h2{font-size:clamp(1.55rem,7vw,2rem)}.story-panel.story-second .use-eyebrow{margin-bottom:6px;font-size:.68rem}.story-panel.story-second .use-cards{grid-template-columns:1fr;gap:10px}.story-panel.story-second .use-card{display:grid;grid-template-columns:clamp(84px,26vw,110px) minmax(0,1fr);align-items:center;border-radius:16px}.story-panel.story-second .use-art{height:auto;aspect-ratio:1;margin:8px;border-radius:12px}.story-panel.story-second .use-art img{max-width:80%;height:auto;max-height:80%}.story-panel.story-second .use-chip{display:none}.story-panel.story-second .use-body{padding:8px 12px 8px 2px}.story-panel.story-second .use-body h3{margin:.1em 0 .25em;font-size:1.1rem}.story-panel.story-second .use-who{font-size:.7rem}.story-panel.story-second .use-desc{font-size:.76rem;line-height:1.38}.story-panel.story-second .use-tags{margin-top:5px;font-size:.64rem}}
+    @media(max-width:620px){.story-panel.story-second{inset:4% 5%;gap:12px}.story-panel.story-second h2{font-size:clamp(1.55rem,7vw,2rem)}.story-panel.story-second .use-eyebrow{margin-bottom:6px;font-size:.95rem}.story-panel.story-second .use-cards{grid-template-columns:1fr;gap:10px}.story-panel.story-second .use-card{display:grid;grid-template-columns:clamp(84px,26vw,110px) minmax(0,1fr);align-items:center;border-radius:16px}.story-panel.story-second .use-art{height:auto;aspect-ratio:1;margin:8px;border-radius:12px}.story-panel.story-second .use-art img{max-width:80%;height:auto;max-height:80%}.story-panel.story-second .use-chip{display:none}.story-panel.story-second .use-body{padding:8px 12px 8px 2px}.story-panel.story-second .use-body h3{margin:.1em 0 .25em;font-size:1.1rem}.story-panel.story-second .use-who{font-size:.7rem}.story-panel.story-second .use-desc{font-size:.76rem;line-height:1.38}.story-panel.story-second .use-tags{margin-top:5px;font-size:.64rem}}
 </style>
 </head>
 <body>
@@ -237,12 +237,8 @@
           </div>
         </div>
         <div class="hero-story" aria-label="Flea Studio가 행사와 기록을 나누어 맡습니다">
-          <div class="story-panel story-one story-first">
-            <div class="story-copy"><h2>선생님들은<br>행사에 집중하세요</h2><p>그날의 행사를 비즈니스 자산으로 남겨드립니다.</p></div>
-
-          </div>
           <div class="story-panel story-two story-second">
-            <div class="story-copy"><div class="use-eyebrow">ONE VIDEO · THREE USES</div><h2>영상 하나, 세 곳에서 쓰입니다</h2></div>
+            <div class="story-copy"><div class="use-eyebrow">행사는 많이 하는데, 남는 영상이 없다면</div><h2>영상 하나, 세 곳에서 쓰입니다</h2></div>
             <ul class="use-cards" aria-label="행사 영상을 활용하는 세 곳">
               <li class="use-card" style="--i:0">
                 <div class="use-art tone-yellow"><img src="assets/pictogram-agency-proposal.png" alt="제안서와 재생 버튼"><span class="use-chip">제안서에 삽입</span></div>
@@ -348,7 +344,7 @@
         const start = section.getBoundingClientRect().top + scrollY - (header?.offsetHeight || 0);
         const range = Math.max(1, section.offsetHeight - scene.offsetHeight);
         const progress = clamp((scrollY - start) / range, 0, 1);
-        const montageProgress = clamp(progress / .50, 0, 1);
+        const montageProgress = clamp(progress / .575, 0, 1);
         const phase = montageProgress * (shots.length - 1);
         const index = Math.min(shots.length - 1, Math.floor(phase));
         const local = index === shots.length - 1 ? 1 : phase - index;
@@ -369,8 +365,8 @@
         });
         const active = Math.min(shots.length - 1, Math.round(phase));
         dots.forEach((dot, i) => dot.classList.toggle('is-active', i === active));
-        const cameraCopy = 1 - smooth(clamp((progress - .47) / .05, 0, 1));
-        const orangeStage = smooth(clamp((progress - .48) / .07, 0, 1));
+        const cameraCopy = 1 - smooth(clamp((progress - .54) / .058, 0, 1));
+        const orangeStage = smooth(clamp((progress - .55) / .08, 0, 1));
         if (header) {
           const headerHeight = header.offsetHeight;
           const heroBounds = section.getBoundingClientRect();
@@ -389,12 +385,10 @@
             header.classList.toggle('is-orange-stage', orangeStage >= .62);
           }
         }
-        const firstIn = smooth(clamp((progress - .51) / .06, 0, 1));
-        const firstOut = 1 - smooth(clamp((progress - .70) / .06, 0, 1));
-        const secondIn = smooth(clamp((progress - .76) / .08, 0, 1));
+        const secondIn = smooth(clamp((progress - .64) / .08, 0, 1));
         scene.style.setProperty('--camera-hero-opacity', cameraCopy.toFixed(3));
         scene.style.setProperty('--orange-stage', orangeStage.toFixed(3));
-        scene.style.setProperty('--story-one', (firstIn * firstOut).toFixed(3));
+        scene.style.setProperty('--story-one', '0');
         scene.style.setProperty('--story-two', secondIn.toFixed(3));
       }
       function requestUpdate() {
