@@ -172,6 +172,25 @@
     .story-panel.story-first h2{font-size:clamp(2.6rem,6.6vw,7.2rem);line-height:1.1;letter-spacing:-.055em}
     .story-panel.story-first .story-copy>p{max-width:none;margin:clamp(22px,3.6vh,44px) auto 0;font-size:clamp(1.15rem,2vw,2rem);line-height:1.5;font-weight:700}
     @media(max-width:620px){.story-panel.story-first{grid-template-columns:1fr;align-content:center}.story-panel.story-first h2{font-size:clamp(2.3rem,11vw,3.4rem);line-height:1.12}.story-panel.story-first .story-copy>p{font-size:clamp(1rem,4.4vw,1.2rem);word-break:keep-all}}
+
+    /* use-cards: 영상 하나, 세 곳에서 */
+    .story-panel.story-second{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:center;justify-items:center;gap:clamp(18px,3.4vh,40px);text-align:center}
+    .story-panel.story-second .story-copy{max-width:1100px}
+    .story-panel.story-second .use-eyebrow{margin-bottom:clamp(8px,1.4vh,14px);font-size:clamp(.78rem,.95vw,.95rem);font-weight:800;letter-spacing:.14em;color:#fff;opacity:.85}
+    .story-panel.story-second h2{font-size:clamp(2rem,3.9vw,4.4rem);line-height:1.12;letter-spacing:-.05em;color:#fff}
+    .story-panel.story-second .use-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,1.8vw,28px);width:min(100%,1320px);list-style:none;margin:0;padding:0;text-align:left}
+    .story-panel.story-second .use-card{display:flex;flex-direction:column;overflow:hidden;border-radius:clamp(18px,1.8vw,28px);background:#fff5e0;color:#3a312b;box-shadow:0 18px 40px #7c2c1230;transform:translateY(calc((1 - var(--story-two,0))*(1rem + var(--i,0)*1.2rem)))}
+    .story-panel.story-second .use-art{position:relative;display:grid;place-items:center;height:clamp(150px,27vh,290px);margin:clamp(8px,.9vw,14px);border-radius:clamp(12px,1.3vw,20px)}
+    .story-panel.story-second .tone-yellow{background:#f3cf73}.story-panel.story-second .tone-green{background:#b4d3a0}.story-panel.story-second .tone-blue{background:#b9d3ee}
+    .story-panel.story-second .use-art img{width:auto;max-width:68%;height:68%;object-fit:contain;filter:drop-shadow(0 14px 16px #3a312b30)}
+    .story-panel.story-second .use-chip{position:absolute;right:clamp(8px,1vw,14px);bottom:clamp(8px,1vw,14px);padding:.45em .9em;border-radius:999px;background:#191817;color:#fff;font-size:clamp(.68rem,.85vw,.85rem);font-weight:800;letter-spacing:-.01em}
+    .story-panel.story-second .use-body{padding:clamp(6px,.8vh,10px) clamp(16px,1.6vw,26px) clamp(16px,2.4vh,26px)}
+    .story-panel.story-second .use-who{font-size:clamp(.8rem,.95vw,.95rem);font-weight:800;color:#EA5E3D}
+    .story-panel.story-second .use-body h3{margin:.25em 0 .4em;font-size:clamp(1.3rem,1.9vw,2.1rem);line-height:1.15;letter-spacing:-.04em;font-weight:900;color:#3a312b}
+    .story-panel.story-second .use-desc{font-size:clamp(.88rem,1.05vw,1.08rem);line-height:1.55;font-weight:600;color:#4d423a;word-break:keep-all}
+    .story-panel.story-second .use-tags{margin-top:clamp(8px,1.3vh,14px);font-size:clamp(.72rem,.82vw,.84rem);font-weight:600;color:#a39a8f}
+    @media(max-width:900px){.story-panel.story-second{inset:6% 5%}.story-panel.story-second .use-art{height:clamp(110px,18vh,190px)}.story-panel.story-second .use-body{padding-inline:14px}.story-panel.story-second .use-desc{line-height:1.45}}
+    @media(max-width:620px){.story-panel.story-second{inset:4% 5%;gap:12px}.story-panel.story-second h2{font-size:clamp(1.55rem,7vw,2rem)}.story-panel.story-second .use-eyebrow{margin-bottom:6px;font-size:.68rem}.story-panel.story-second .use-cards{grid-template-columns:1fr;gap:10px}.story-panel.story-second .use-card{display:grid;grid-template-columns:clamp(84px,26vw,110px) minmax(0,1fr);align-items:center;border-radius:16px}.story-panel.story-second .use-art{height:auto;aspect-ratio:1;margin:8px;border-radius:12px}.story-panel.story-second .use-art img{max-width:80%;height:auto;max-height:80%}.story-panel.story-second .use-chip{display:none}.story-panel.story-second .use-body{padding:8px 12px 8px 2px}.story-panel.story-second .use-body h3{margin:.1em 0 .25em;font-size:1.1rem}.story-panel.story-second .use-who{font-size:.7rem}.story-panel.story-second .use-desc{font-size:.76rem;line-height:1.38}.story-panel.story-second .use-tags{margin-top:5px;font-size:.64rem}}
 </style>
 </head>
 <body>
@@ -223,11 +242,20 @@
 
           </div>
           <div class="story-panel story-two story-second">
-            <div class="story-copy"><h2>영상 하나,<br>세 곳에서 쓰입니다</h2></div>
-            <ul class="story-benefits" aria-label="행사 영상을 활용하는 세 곳">
-              <li><span class="benefit-copy"><span class="who">업체에서는</span><span class="description">제안 경쟁력을 높이는</span><strong>레퍼런스로</strong></span><img src="assets/pictogram-agency-proposal.png" alt="제안서와 재생 버튼"></li>
-              <li><span class="benefit-copy"><span class="who">원에서는</span><span class="description">홍보에 쓰이는</span><strong>행사 아카이브로</strong></span><img src="assets/pictogram-center-blog.png" alt="행사 영상 썸네일이 있는 게시판"></li>
-              <li><span class="benefit-copy"><span class="who">학부모에게는</span><span class="description">아이와 함께한 그날의</span><strong>추억으로</strong></span><img src="assets/pictogram-parent-memory.png" alt="아이의 행사 영상을 담은 휴대전화와 하트"></li>
+            <div class="story-copy"><div class="use-eyebrow">ONE VIDEO · THREE USES</div><h2>영상 하나, 세 곳에서 쓰입니다</h2></div>
+            <ul class="use-cards" aria-label="행사 영상을 활용하는 세 곳">
+              <li class="use-card" style="--i:0">
+                <div class="use-art tone-yellow"><img src="assets/pictogram-agency-proposal.png" alt="제안서와 재생 버튼"><span class="use-chip">제안서에 삽입</span></div>
+                <div class="use-body"><div class="use-who">유아체육 업체는</div><h3>제안 레퍼런스</h3><div class="use-desc">우리 행사가 이렇게 진행된다는 걸 영상 한 편으로 보여주고, 원에 내는 제안의 경쟁력을 높입니다.</div><div class="use-tags">원 제안서 · 소개 자료 · 계약 미팅</div></div>
+              </li>
+              <li class="use-card" style="--i:1">
+                <div class="use-art tone-green"><img src="assets/pictogram-center-blog.png" alt="행사 영상 썸네일이 있는 게시판"><span class="use-chip">홈페이지에 게시</span></div>
+                <div class="use-body"><div class="use-who">원은</div><h3>행사 아카이브</h3><div class="use-desc">홍보에 쓰고, 해마다 쌓이는 행사 기록으로 남깁니다.</div><div class="use-tags">홈페이지 · SNS · 설명회</div></div>
+              </li>
+              <li class="use-card" style="--i:2">
+                <div class="use-art tone-blue"><img src="assets/pictogram-parent-memory.png" alt="아이의 행사 영상을 담은 휴대전화와 하트"><span class="use-chip">학부모 공유</span></div>
+                <div class="use-body"><div class="use-who">학부모는</div><h3>그날의 추억</h3><div class="use-desc">아이와 함께한 그날을 영상으로 간직하고 가족에게 공유합니다.</div><div class="use-tags">하이라이트 · 공유 링크 · 소장</div></div>
+              </li>
             </ul>
           </div>
         </div>
